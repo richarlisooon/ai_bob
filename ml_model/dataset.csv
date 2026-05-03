@@ -1,0 +1,744 @@
+text,intent
+привет,greeting
+здравствуй,greeting
+добрый день,greeting
+добрый вечер,greeting
+добрые сутки,greeting
+салют,greeting
+эй привет,greeting
+привет друг,greeting
+ты здесь,greeting
+привет робот,greeting
+привет чат бот,greeting
+приветствую,greeting
+здравствуйте,greeting
+привет всему миру,greeting
+привет дружок,greeting
+здравствуй дружок,greeting
+привет сосед,greeting
+привет мир,greeting
+приветствую вас,greeting
+привет принцесса,greeting
+ну привет,greeting
+о привет,greeting
+привет малыш,greeting
+привет красавица,greeting
+привет командир,greeting
+привет шеф,greeting
+привет босс,greeting
+привет всем,greeting
+привет тебе,greeting
+хай,greeting
+хелло,greeting
+здарова,greeting
+хей,greeting
+доброе утро,greeting
+hi,greeting
+hello,greeting
+здорово,greeting
+йо,greeting
+ку,greeting
+здравия желаю,greeting
+доброго времени суток,greeting
+здаров,greeting
+приветик,greeting
+здравствуй друг,greeting
+привет боб,greeting
+привет бот,greeting
+рад тебя видеть,greeting
+рад видеть,greeting
+здрасте,greeting
+здрасти,greeting
+вечер добрый,greeting
+утро доброе,greeting
+какая погода,weather
+какая погода в москве,weather
+какая температура,weather
+будет ли дождь,weather
+будет ли снег,weather
+температура на улице,weather
+погода сегодня,weather
+погода завтра,weather
+какая погода завтра,weather
+какой будет завтра день,weather
+температура в санкт-петербурге,weather
+погода в москве,weather
+температура в пятигорске,weather
+какая температура в екатеринбурге,weather
+дождик будет,weather
+снег будет идти,weather
+сегодня будет облачно,weather
+завтра жарко,weather
+какой ветер,weather
+влажность воздуха,weather
+давление атмосферное,weather
+какая облачность,weather
+сводка погоды,weather
+прогноз погоды,weather
+какая погода будет на неделю,weather
+долгосрочный прогноз,weather
+что на улице,weather
+холодно сегодня,weather
+тепло на улице,weather
+градусы за окном,weather
+сколько градусов,weather
+сколько градусов в москве,weather
+какая температура в питере,weather
+погода в спб,weather
+погода в нижнем новгороде,weather
+погода в казани,weather
+дождь будет,weather
+снег идет,weather
+какая погода в екб,weather
+температура воздуха,weather
+покажи погоду,weather
+скажи погоду,weather
+погодка какая,weather
+на улице дождь,weather
+солнечно сегодня,weather
+ветрено на улице,weather
+морозно,weather
+жарко сейчас,weather
+какой прогноз,weather
+температура за окном,weather
+погода в саратове,weather
+погода в самаре,weather
+погода в ростове,weather
+погода в новосибирске,weather
+погода в челябинске,weather
+погода в воронеже,weather
+какая температура в сарове,weather
+холодно ли на улице,weather
+дождливо ли сегодня,weather
+есть ли ветер,weather
+какие осадки,weather
+метеопрогноз,weather
+чё по погоде,weather
+на улице норм,weather
+снежно за окном,weather
+погода в краснодаре,weather
+какой мороз,weather
+какая жара,weather
+прогноз на завтра,weather
+прогноз на неделю,weather
+пока,goodbye
+до свидания,goodbye
+пока пока,goodbye
+до встречи,goodbye
+я иду,goodbye
+мне пора,goodbye
+буду позже,goodbye
+до скорого,goodbye
+до завтра,goodbye
+до вечера,goodbye
+до утра,goodbye
+я пошёл,goodbye
+спасибо пока,goodbye
+спасибо до встречи,goodbye
+пока чат бот,goodbye
+прощай,goodbye
+пока братан,goodbye
+пока сестра,goodbye
+пока народ,goodbye
+я вас покидаю,goodbye
+мне нужно идти,goodbye
+хватит разговаривать,goodbye
+заканчиваем на этом,goodbye
+покеда,goodbye
+чао,goodbye
+увидимся,goodbye
+всего доброго,goodbye
+bye,goodbye
+goodbye,goodbye
+до связи,goodbye
+пока друг,goodbye
+я ухожу,goodbye
+мне пора идти,goodbye
+на этом всё,goodbye
+всё пока,goodbye
+ну всё давай,goodbye
+бывай,goodbye
+я пошла,goodbye
+удаляюсь,goodbye
+давай до завтра,goodbye
+ну давай пока,goodbye
+пока боб,goodbye
+пока бот,goodbye
+до скорой встречи,goodbye
+ладно пока,goodbye
+хорошо пока,goodbye
+спокойной ночи,goodbye
+пора спать,goodbye
+отключаюсь,goodbye
+ухожу,goodbye
+всё давай,goodbye
+пойду я,goodbye
+пора мне,goodbye
+помощь,help
+помоги,help
+помощь нужна,help
+как это работает,help
+как пользоваться,help
+как использовать,help
+что ты умеешь,help
+какие команды,help
+список команд,help
+меню,help
+справка,help
+информация,help
+подсказка,help
+объясни,help
+что нужно делать,help
+инструкция,help
+мануал,help
+руководство,help
+гайд,help
+как начать,help
+первые шаги,help
+новичку,help
+для начинающих,help
+что это,help
+объяснение,help
+функции,help
+возможности,help
+что делать,help
+какие опции,help
+настройки,help
+как настроить,help
+помоги мне,help
+помоги пожалуйста,help
+мне нужна помощь,help
+не понимаю что делать,help
+покажи команды,help
+какие есть функции,help
+что умеет бот,help
+какие у тебя навыки,help
+научи меня,help
+как работает бот,help
+что ты можешь,help
+чем ты можешь помочь,help
+расскажи о возможностях,help
+как с тобой общаться,help
+что ты знаешь,help
+какие есть команды,help
+как тобой пользоваться,help
+дай инструкцию,help
+покажи функции,help
+покажи возможности,help
+подскажи как пользоваться,help
+расскажи как работаешь,help
+что тут можно делать,help
+помощь с ботом,help
+помоги разобраться,help
+не понимаю как работает,help
+сколько время,time
+который час,time
+какое время,time
+время сейчас,time
+сколько сейчас времени,time
+текущее время,time
+подскажи время,time
+скажи время,time
+часы,time
+сколько на часах,time
+времени сколько,time
+который сейчас час,time
+время покажи,time
+сколько времени сейчас,time
+покажи время,time
+скажи который час,time
+что по времени,time
+часики тикают,time
+время скажи пожалуйста,time
+который час сейчас,time
+подскажи сколько времени,time
+покажи часы,time
+сколько натикало,time
+время подскажи,time
+часы покажи,time
+скажи сколько сейчас,time
+сейчас сколько,time
+сколько сейчас,time
+скажи сколько времени,time
+скока времени,time
+скока время,time
+времечко покажи,time
+часики,time
+щас сколько,time
+сколько щас,time
+который щас час,time
+щас который час,time
+подскажи час,time
+тикают часы,time
+посчитай,calculator
+вычисли,calculator
+калькулятор,calculator
+сколько будет,calculator
+калькулятор включи,calculator
+посчитай мне,calculator
+давай посчитаем,calculator
+нужно посчитать,calculator
+помоги посчитать,calculator
+вычисли мне,calculator
+пример реши,calculator
+реши пример,calculator
+сколько будет два плюс два,calculator
+математика,calculator
+арифметика,calculator
+калькулятор нужен,calculator
+посчитай пожалуйста,calculator
+вычислить,calculator
+подсчитай,calculator
+считай,calculator
+нужен калькулятор,calculator
+открой калькулятор,calculator
+включи калькулятор,calculator
+давай считать,calculator
+нужно вычислить,calculator
+посчитай за меня,calculator
+помоги с математикой,calculator
+реши задачу,calculator
+давай решим пример,calculator
+пример посчитай,calculator
+вычисли пожалуйста,calculator
+сколько будет пять плюс три,calculator
+три умножить на четыре,calculator
+десять разделить на два,calculator
+семь минус три,calculator
+посчитай сумму,calculator
+какой результат,calculator
+вычисли результат,calculator
+реши это,calculator
+нужно решить пример,calculator
+помоги с примером,calculator
+меня зовут,name_intro
+я артём,name_intro
+я максим,name_intro
+меня зовут дима,name_intro
+меня зовут саша,name_intro
+я катя,name_intro
+я даша,name_intro
+моё имя,name_intro
+зовут меня,name_intro
+я андрей,name_intro
+я мария,name_intro
+имя моё,name_intro
+меня зовут ваня,name_intro
+я женя,name_intro
+my name is,name_intro
+я миша,name_intro
+я влад,name_intro
+меня зовут настя,name_intro
+я лена,name_intro
+мое имя алексей,name_intro
+я оля,name_intro
+я костя,name_intro
+я сергей,name_intro
+я никита,name_intro
+меня зовут олег,name_intro
+я алина,name_intro
+я виктор,name_intro
+зови меня,name_intro
+называй меня,name_intro
+мое имя,name_intro
+моё имя виктория,name_intro
+меня можно звать,name_intro
+я денис,name_intro
+я роман,name_intro
+я антон,name_intro
+я игорь,name_intro
+я юля,name_intro
+я павел,name_intro
+я илья,name_intro
+я кирилл,name_intro
+я наташа,name_intro
+я марина,name_intro
+я таня,name_intro
+я света,name_intro
+я вова,name_intro
+я петя,name_intro
+я коля,name_intro
+я дарья,name_intro
+я анна,name_intro
+я елена,name_intro
+я ирина,name_intro
+я ольга,name_intro
+я татьяна,name_intro
+я александр,name_intro
+я дмитрий,name_intro
+я егор,name_intro
+я глеб,name_intro
+я матвей,name_intro
+я тимур,name_intro
+я руслан,name_intro
+я даниил,name_intro
+я степан,name_intro
+я фёдор,name_intro
+я борис,name_intro
+спасибо,thanks
+благодарю,thanks
+сенкс,thanks
+thanks,thanks
+спасибо большое,thanks
+спасибо тебе,thanks
+благодарю тебя,thanks
+от души спасибо,thanks
+мерси,thanks
+спс,thanks
+спасибки,thanks
+спасибочки,thanks
+благодарочка,thanks
+спасибо огромное,thanks
+большое спасибо,thanks
+спасиб,thanks
+ну спасибо,thanks
+вот спасибо,thanks
+спасибо за помощь,thanks
+благодарствую,thanks
+премного благодарен,thanks
+спасибо родной,thanks
+спасибо дорогой,thanks
+о спасибо,thanks
+благодарю вас,thanks
+ой спасибо,thanks
+ого спасибо,thanks
+спасибо что помог,thanks
+спс большое,thanks
+спасибо за ответ,thanks
+благодарю за ответ,thanks
+спасибо за информацию,thanks
+благодарю за помощь,thanks
+огромное спасибо,thanks
+респект,thanks
+спасибо бро,thanks
+спасибо друг,thanks
+ты очень помог спасибо,thanks
+вот это помощь спасибо,thanks
+спасибо тебе большое,thanks
+молодец,compliment
+умница,compliment
+класс,compliment
+отлично,compliment
+супер,compliment
+красава,compliment
+круто,compliment
+огонь,compliment
+топ,compliment
+лучший,compliment
+великолепно,compliment
+шикарно,compliment
+бомба,compliment
+кайф,compliment
+прекрасно,compliment
+замечательно,compliment
+ты лучший,compliment
+ты крут,compliment
+браво,compliment
+ты молодец,compliment
+красавчик,compliment
+вау,compliment
+офигенно,compliment
+потрясающе,compliment
+шедевр,compliment
+гениально,compliment
+восхитительно,compliment
+обалдеть,compliment
+нереально круто,compliment
+ты гений,compliment
+ты красавчик,compliment
+классно,compliment
+пушка,compliment
+жесть как круто,compliment
+ты мега крут,compliment
+восторг,compliment
+невероятно,compliment
+отлично сделано,compliment
+хорошо сделано,compliment
+прекрасная работа,compliment
+отличная работа,compliment
+хорошая работа,compliment
+как тебя зовут,identity
+твоё имя,identity
+кто ты,identity
+ты кто,identity
+как зовут тебя,identity
+ты бот,identity
+ты робот,identity
+кто ты такой,identity
+скажи кто ты,identity
+представься,identity
+назовись,identity
+ты человек,identity
+ты настоящий,identity
+как тебя звать,identity
+как тебя называть,identity
+ты кто такой,identity
+ты живой,identity
+ты машина,identity
+ты программа,identity
+ты искусственный интеллект,identity
+какое у тебя имя,identity
+тебя как звать,identity
+назови своё имя,identity
+скажи своё имя,identity
+ты что за бот,identity
+кто тебя создал,identity
+ты нейросеть,identity
+ты ии,identity
+кто ты по жизни,identity
+ты реальный,identity
+ты виртуальный,identity
+как тебя называют,identity
+тебя как зовут,identity
+ты кто вообще,identity
+а ты кто,identity
+история,history
+что мы обсуждали,history
+что я писал,history
+покажи историю,history
+наша история,history
+что мы говорили,history
+предыдущие сообщения,history
+прошлые сообщения,history
+что было раньше,history
+наши разговоры,history
+о чем мы говорили,history
+что обсуждали,history
+покажи переписку,history
+покажи чат,history
+верни историю,history
+открой историю,history
+наш разговор,history
+вспомни что писали,history
+прокрути историю,history
+что я спрашивал,history
+что было в чате,history
+наша переписка,history
+покажи что писали,history
+что я тебе говорил,history
+вспомни наш разговор,history
+покажи диалог,history
+предыдущий диалог,history
+что ты мне отвечал,history
+лента сообщений,history
+покажи сообщения,history
+история диалога,history
+история переписки,history
+что мы тут обсуждали,history
+что было до этого,history
+прошлый диалог,history
+прошлый разговор,history
+предыдущий разговор,history
+вспомни что я писал,history
+покажи предыдущие,history
+очисти историю,clear_history
+забудь,clear_history
+clear history,clear_history
+удали историю,clear_history
+сотри историю,clear_history
+почисти историю,clear_history
+забудь всё,clear_history
+удали всё,clear_history
+очисть чат,clear_history
+забудь что я писал,clear_history
+сбрось историю,clear_history
+обнули историю,clear_history
+удали переписку,clear_history
+очисти чат,clear_history
+стереть историю,clear_history
+обнули чат,clear_history
+удали сообщения,clear_history
+сотри сообщения,clear_history
+забудь наш разговор,clear_history
+удали наш разговор,clear_history
+почисти чат,clear_history
+удали диалог,clear_history
+сотри чат,clear_history
+забудь переписку,clear_history
+начни с чистого листа,clear_history
+сбрось чат,clear_history
+сбрось всё,clear_history
+обнули всё,clear_history
+вычисти историю,clear_history
+удали всё что было,clear_history
+сотри диалог,clear_history
+сотри всё,clear_history
+удали всю переписку,clear_history
+забудь всё что было,clear_history
+обнули переписку,clear_history
+сотри переписку,clear_history
+очисти всё,clear_history
+очисти переписку,clear_history
+логи,logs
+покажи логи,logs
+посмотреть логи,logs
+лог файлы,logs
+покажи записи,logs
+системные логи,logs
+журнал,logs
+покажи журнал,logs
+записи системы,logs
+лог файл,logs
+покажи лог,logs
+открой логи,logs
+лог событий,logs
+журнал событий,logs
+журнал системы,logs
+системный журнал,logs
+покажи лог файл,logs
+покажи системные записи,logs
+логирование,logs
+отчёт,logs
+покажи отчёт,logs
+что в логах,logs
+последние записи,logs
+лог ошибок,logs
+журнал ошибок,logs
+покажи журнал ошибок,logs
+покажи последние логи,logs
+открой журнал,logs
+дай логи,logs
+скинь логи,logs
+покажи лог ошибок,logs
+последние логи,logs
+системные записи,logs
+покажи последние записи,logs
+что там в журнале,logs
+лог бота,logs
+журнал бота,logs
+какое сегодня число,date
+какая сегодня дата,date
+что сегодня за число,date
+какой сегодня день,date
+сегодняшняя дата,date
+текущая дата,date
+какое число сейчас,date
+скажи дату,date
+покажи дату,date
+какой день недели,date
+сегодня какой день,date
+число сегодня,date
+дата сегодня,date
+какой сегодня день недели,date
+скажи какое число,date
+какое число,date
+что за дата,date
+какой сейчас день,date
+сегодня что за день,date
+какой месяц сейчас,date
+какой год,date
+скажи дату и время,date
+покажи число,date
+скажи число,date
+сколько сегодня,date
+какое сегодня,date
+день сегодня какой,date
+дата какая,date
+число какое,date
+сегодня число,date
+скажи сегодняшнее число,date
+у тебя всё хорошо,smalltalk
+как настроение,smalltalk
+ты в порядке,smalltalk
+как ты себя чувствуешь,smalltalk
+ты счастлив,smalltalk
+всё норм,smalltalk
+что делаешь,smalltalk
+чем занимаешься,smalltalk
+скучно,smalltalk
+поговори со мной,smalltalk
+расскажи что нибудь,smalltalk
+развлеки меня,smalltalk
+расскажи анекдот,smalltalk
+пошути,smalltalk
+смешное расскажи,smalltalk
+что думаешь,smalltalk
+твоё мнение,smalltalk
+скучаешь,smalltalk
+ты скучал по мне,smalltalk
+давно не виделись,smalltalk
+соскучился,smalltalk
+поболтаем,smalltalk
+просто поговорим,smalltalk
+поговори,smalltalk
+поболтай со мной,smalltalk
+интересно поговорить,smalltalk
+мне скучно,smalltalk
+давай пообщаемся,smalltalk
+что тебе нравится,smalltalk
+любимое что нибудь,smalltalk
+ты любишь что нибудь,smalltalk
+есть ли у тебя чувства,smalltalk
+ты можешь чувствовать,smalltalk
+что чувствуешь,smalltalk
+тебе не скучно,smalltalk
+чем тебе интересно заниматься,smalltalk
+привет как тебя зовут,greeting
+ау,greeting
+эй ты тут,greeting
+есть кто,greeting
+отзовись,greeting
+боб ты здесь,greeting
+боб привет,greeting
+какое настроение,smalltalk
+твоё настроение,smalltalk
+как твоё настроение,smalltalk
+у тебя хорошее настроение,smalltalk
+настроение как,smalltalk
+ты в настроении,smalltalk
+как ты себя чувствуешь сегодня,smalltalk
+ты счастливый,smalltalk
+тебе хорошо,smalltalk
+тебе плохо,smalltalk
+как дела у тебя,smalltalk
+как твои дела,smalltalk
+как делишки,smalltalk
+как жизнь,smalltalk
+как поживаешь,smalltalk
+как вы поживаете,smalltalk
+что нового у тебя,smalltalk
+что у тебя нового,smalltalk
+что слышно,smalltalk
+чем живёшь,smalltalk
+как оно,smalltalk
+как сам,smalltalk
+как ты там,smalltalk
+с тобой приятно общаться,smalltalk
+поболтаем немного,smalltalk
+давай поговорим,smalltalk
+хочу поговорить,smalltalk
+поговори со мной немного,smalltalk
+что любишь,smalltalk
+что тебе нравится делать,smalltalk
+твои интересы,smalltalk
+скажи что нибудь,smalltalk
+просто поговори,smalltalk
+просто общение,smalltalk
+как твои успехи,smalltalk
+как прогресс,smalltalk
+как работается,smalltalk
+привет как дела у тебя,greeting
+рад познакомиться,greeting
+приветствую тебя,greeting
+здравствуй бот,greeting
+приветик бот,greeting
+расскажи о себе подробнее,identity
+кто ты вообще такой,identity
+что из себя представляешь,identity
+ты что за штука,identity
+объясни кто ты,identity
+поговорим о жизни,smalltalk
+просто хочу поболтать,smalltalk
+есть о чём поговорить,smalltalk
+скажи что нибудь интересное,smalltalk
+чем порадуешь,smalltalk
+ты отлично справился,compliment
+хорошо объяснил,compliment
+отличный бот,compliment
+ты лучший бот,compliment
+как мне с тобой работать,help
+скажи что умеешь делать,help
+что ты умеешь вообще,help
+закрыть чат,goodbye
+завершить разговор,goodbye
+выйти из чата,goodbye
